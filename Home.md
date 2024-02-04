@@ -39,11 +39,19 @@ This event combines computer science and mathematics to solve problems. The obje
     • Host regular practices.   
     • Have fun!   
 
+## SciOly Links 
 http://wayneoaklandso.weebly.com/   
    
 https://macombso.org/index.php/elementary/eso-events   
 
-What is a scantron -    
+## Learn Python
+https://www.w3schools.com/python/default.asp
+
+## Learn Java
+https://www.w3schools.com/java/default.asp   
+
+
+## What is a scantron -    
 
 Scantron refers to scannable answer sheets used for testing purposes.
 ![Scantron](https://github.com/BlueUnicorn7777/SourceCode/blob/main/Scantron.png)
