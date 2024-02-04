@@ -31,7 +31,7 @@ This event combines computer science and mathematics to solve problems. The obje
     2. Time to finish the test will be used as the 2nd tie-breaker.   
 
 
-### Event coach responsibilities :   
+## Event coach responsibilities :   
     • Know the Science Olympiad rules.   
     • Set goals for the students.   
     • Set a criterion for continued participation.   
