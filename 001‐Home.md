@@ -50,6 +50,13 @@ https://www.w3schools.com/python/default.asp
 ## Learn Java
 https://www.w3schools.com/java/default.asp   
 
+## Install vscode
+
+https://code.visualstudio.com/download
+
+## Install Python
+https://www.python.org/downloads/
+
 
 ## What is a scantron -    
 
